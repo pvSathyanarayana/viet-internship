@@ -29,6 +29,11 @@
                 <p>I am interested in web
                    development</p>
                 <a class="btn" href="#contact">Contact Me</a>
+                <button id="toggleBtn">Show / Hide My Details</button>
+
+                <p id="myDetails" style="display:none;">
+                    I am Sathya an ai developer.
+                </p>
             </div>
             <div class="profile">
                 <img src="240_F_245563558_XH9Pe5LJI2kr7VQuzQKAjAbz9PAyejG1.jpg" alt="Sathya profile photo">
@@ -77,12 +82,19 @@
 
         <section class="section" id="contact">
             <h2>Contact Me</h2>
-            <form>
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <textarea placeholder="Your Message" rows="5" required></textarea>
-                <button type="submit">Send Message</button>
-            </form>
+            
+           <form id="contactForm">
+             <input type="text" id="name" placeholder="Your Name" required>
+
+             <input type="email" id="email" placeholder="Your Email" required>
+
+              <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+
+              <button type="submit">Send Message</button>
+           </form>
+           <p id="response"></p>
+
+            
             <p>GitHub: <a href="https://github.com/pvSathyanarayana" target="_blank">Visit My GitHub</a></p>
         </section>
     </main>
@@ -90,6 +102,7 @@
     <footer>
         <p>© 2026 PV Sathya Narayana | My Portfolio</p>
     </footer>
-
+   
+    <script src="script.js"></script>
 </body>
 </html>
