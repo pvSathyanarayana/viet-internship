@@ -57,9 +57,64 @@ th {
   background-color: #dbeafe;
 }
 
+/* Profile Update Form */
+
+.update-form {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #00000015;
+}
+
+.update-form input {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.update-form button {
+  background-color: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.update-form button:hover {
+  background-color: #1e40af;
+}
+
+.update-form p {
+  color: green;
+  font-weight: bold;
+}
+
+/* Footer */
+
 footer {
   background-color: #1e293b;
   color: white;
   text-align: center;
   padding: 15px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 600px) {
+  main {
+    margin: 15px auto;
+    padding: 12px;
+  }
+
+  header {
+    padding: 18px;
+  }
 }
